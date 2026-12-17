@@ -1,0 +1,10 @@
+# Core data analysis libraries
+pandas
+numpy
+matplotlib
+
+# Excel report export
+openpyxl
+
+# Run the Jupyter Notebook
+notebook
